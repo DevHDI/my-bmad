@@ -1,6 +1,6 @@
 # Dockerfile — my-bmad
 # Note : reste a la racine (et non docker/Dockerfile) pour simplifier le build context
-FROM node:20-alpine AS base
+FROM node:24-alpine AS base
 
 # Install pnpm
 RUN corepack enable && corepack prepare pnpm@10.28.1 --activate
